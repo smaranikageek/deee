@@ -1,0 +1,24 @@
+#!/bin/bash
+
+echo "Enter your marks"
+read marks
+
+if [ $marks -gt 90 ]
+then
+    echo "Distinction"
+
+elif [ $marks -gt 75 ] && [ $marks -le 90 ]
+then
+    echo "First class"
+
+elif [ $marks -gt 60 ] && [ $marks -le 75 ]
+then
+    echo "Second class"
+
+elif [ $marks -gt 35 ] && [ $marks -le 60 ]
+then
+    echo "Pass"
+else
+    echo "Fail"
+fi
+
